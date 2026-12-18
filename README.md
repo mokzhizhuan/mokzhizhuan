@@ -22,7 +22,7 @@ I explore AI engineering through hands-on personal projects, focusing on retriev
 - 💬 Ask me about Python, Java, Spring Boot, Django REST, React and RAG applications.
 - 🎯 Career direction: AI Application Backend Engineering and RAG Engineering.
 - 📫 Contact: [Email](mailto:gamerdark44@outlook.com)
-- 😄 Pronouns: He/Him
+- 👨‍💻 Pronouns: He/Him
 
 ## 🚀 Featured Projects
 
