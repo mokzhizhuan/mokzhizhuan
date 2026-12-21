@@ -1,7 +1,7 @@
 <p align="right"><img src="https://komarev.com/ghpvc/?username=mokzhizhuan&color=green" alt="Profile views" /></p>
 
 <h1 align="center">Hi there, I'm Mok Zhi Zhuan (Neo Wolf)! 👋</h1>
-<p align="center"><strong>Full-Stack Software Engineer | AI Backend &amp; RAG Development</strong></p>
+<p align="center"><strong>Full-Stack Software Engineer | AI RAG Development</strong></p>
 <p align="center">
   <img src="https://github.com/mokzhizhuan/mokzhizhuan/assets/53340265/b434fe14-56e5-4940-adef-b8183835f63e" width="50%" alt="Profile artwork" />
 </p>
